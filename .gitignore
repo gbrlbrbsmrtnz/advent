@@ -19,5 +19,7 @@ erl_crash.dump
 # Temporary files, for example, from tests.
 /tmp/
 
-# nix direnv
+# nix
 .direnv/
+.nix-mix/
+.nix-hex/
